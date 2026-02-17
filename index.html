@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2' xmlns='http://www.w3.org/1999/xhtml'
+      xmlns:b='http://www.google.com/2005/gml/b'
+      xmlns:data='http://www.google.com/2005/gml/data'
+      xmlns:expr='http://www.google.com/2005/gml/expr'>
+
+<head>
+  <meta charset='UTF-8'/>
+  <meta name='viewport' content='width=device-width, initial-scale=1'/>
+  <title><data:blog.title/></title>
+
+  <b:skin><![CDATA[
+
+  body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #ffffff;
+    margin: 0;
+    padding: 0;
+    color: #222;
+  }
+
+  header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 36px;
+  }
+
+  header p {
+    margin-top: 10px;
+    font-size: 18px;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  .post-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+  }
+
+  h2 {
+    margin-top: 0;
+  }
+
+  a {
+    text-decoration: none;
+    color: #ff6b00;
+    font-weight: 600;
+  }
+
+  .btn {
+    display: inline-block;
+    background: #ff6b00;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 15px;
+  }
+
+  .btn:hover {
+    background: #e65c00;
+  }
+
+  footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+  }
+
+  ]]></b:skin>
+</head>
+
+<body>
+
+<header>
+  <h1><data:blog.title/></h1>
+  <p>Best Tech Gear for Students & Coders</p>
+</header>
+
+<div class="container">
+
+  <b:section id='main' showaddelement='no'>
+    <b:widget id='Blog1' type='Blog' title='Posts'>
+      <b:includable id='main' var='top'>
+        <b:loop values='data:posts' var='post'>
+          <div class="post-card">
+            <h2>
+              <a expr:href='data:post.url'>
+                <data:post.title/>
+              </a>
+            </h2>
+
+            <div>
+              <data:post.snippet/>
+            </div>
+
+            <a class="btn" expr:href='data:post.url'>
+              Read Full Review
+            </a>
+          </div>
+        </b:loop>
+      </b:includable>
+    </b:widget>
+  </b:section>
+
+</div>
+
+<footer>
+  <p>As an Amazon Associate, I earn from qualifying purchases.</p>
+  <p>© 2026 FocusGear Hub</p>
+</footer>
+
+</body>
+</html>
