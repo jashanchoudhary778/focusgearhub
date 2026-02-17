@@ -1,129 +1,104 @@
-<?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE html>
-<html b:version='2' class='v2' xmlns='http://www.w3.org/1999/xhtml'
-      xmlns:b='http://www.google.com/2005/gml/b'
-      xmlns:data='http://www.google.com/2005/gml/data'
-      xmlns:expr='http://www.google.com/2005/gml/expr'>
-
+<html lang="en">
 <head>
-  <meta charset='UTF-8'/>
-  <meta name='viewport' content='width=device-width, initial-scale=1'/>
-  <title><data:blog.title/></title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FocusGear Hub</title>
 
-  <b:skin><![CDATA[
-
-  body {
-    font-family: 'Poppins', Arial, sans-serif;
+<style>
+body {
+    font-family: Arial, sans-serif;
     background: #ffffff;
     margin: 0;
-    padding: 0;
     color: #222;
-  }
+}
 
-  header {
+header {
     background: linear-gradient(135deg, #1e3c72, #2a5298);
-    padding: 50px 20px;
+    padding: 60px 20px;
     text-align: center;
     color: white;
-  }
+}
 
-  header h1 {
+header h1 {
     margin: 0;
-    font-size: 36px;
-  }
+    font-size: 38px;
+}
 
-  header p {
+header p {
     margin-top: 10px;
     font-size: 18px;
-  }
+}
 
-  .container {
+.container {
     max-width: 900px;
-    margin: 40px auto;
+    margin: 50px auto;
     padding: 20px;
-  }
+}
 
-  .post-card {
+.card {
     background: #fff;
     padding: 25px;
     border-radius: 12px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-    margin-bottom: 40px;
-  }
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
 
-  h2 {
+.card h2 {
     margin-top: 0;
-  }
+}
 
-  a {
-    text-decoration: none;
-    color: #ff6b00;
-    font-weight: 600;
-  }
-
-  .btn {
+.button {
     display: inline-block;
     background: #ff6b00;
     color: white;
     padding: 12px 20px;
     border-radius: 6px;
+    text-decoration: none;
     font-weight: bold;
     margin-top: 15px;
-  }
+}
 
-  .btn:hover {
+.button:hover {
     background: #e65c00;
-  }
+}
 
-  footer {
+footer {
     background: #111;
     color: white;
     text-align: center;
     padding: 30px;
-    margin-top: 40px;
-  }
-
-  ]]></b:skin>
+    margin-top: 50px;
+}
+</style>
 </head>
 
 <body>
 
 <header>
-  <h1><data:blog.title/></h1>
-  <p>Best Tech Gear for Students & Coders</p>
+    <h1>🔥 FocusGear Hub</h1>
+    <p>Best Tech Gear for Students & Coders</p>
 </header>
 
 <div class="container">
 
-  <b:section id='main' showaddelement='no'>
-    <b:widget id='Blog1' type='Blog' title='Posts'>
-      <b:includable id='main' var='top'>
-        <b:loop values='data:posts' var='post'>
-          <div class="post-card">
-            <h2>
-              <a expr:href='data:post.url'>
-                <data:post.title/>
-              </a>
-            </h2>
+    <div class="card">
+        <h2>🎧 Best Noise Cancelling Headphones for Studying (2026)</h2>
+        <p>Discover the top headphones that help you focus deeply while studying or coding.</p>
+        <a href="#" class="button">Read Full Review</a>
+    </div>
 
-            <div>
-              <data:post.snippet/>
-            </div>
-
-            <a class="btn" expr:href='data:post.url'>
-              Read Full Review
-            </a>
-          </div>
-        </b:loop>
-      </b:includable>
-    </b:widget>
-  </b:section>
+    <div class="card">
+        <h2>⌨️ Best Mechanical Keyboards Under ₹5000</h2>
+        <p>Improve your typing speed and comfort with these budget mechanical keyboards.</p>
+        <a href="#" class="button">View Comparison</a>
+    </div>
 
 </div>
 
 <footer>
-  <p>As an Amazon Associate, I earn from qualifying purchases.</p>
-  <p>© 2026 FocusGear Hub</p>
+    <p>As an Amazon Associate, I earn from qualifying purchases.</p>
+    <p>© 2026 FocusGear Hub</p>
 </footer>
 
 </body>
